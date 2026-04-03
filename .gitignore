@@ -1,0 +1,15 @@
+# Ephemeral artifacts — never commit
+.local/
+
+# Session journals are local by default
+# If you want to commit them, remove this line
+memory/sessions/
+
+# OS artifacts
+.DS_Store
+Thumbs.db
+
+# Editor artifacts
+.vscode/settings.json
+*.swp
+*.swo
