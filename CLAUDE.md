@@ -72,6 +72,15 @@ Built-in workflows that ship with the workspace:
 - **`/journal`** — Capture session working state at natural boundaries. Creates entries in `memory/sessions/` for cross-session continuity.
 - **`/recap`** — Warm-start a new session from journals and git state. Matched pair with `/journal`.
 - **`/ship`** — End-to-end delivery. On base branch: preps a feature branch. On feature branch: verify → commit → push → PR. One skill for the full cycle.
+- **`/tdd`** — Test-driven development with red-green-refactor loop (vertical slices — one test, one implementation, repeat). Use when building features or fixing bugs with TDD.
+
+### Version Control (jj)
+
+This workspace uses jj (Jujutsu) for local VCS in colocated git repos. Prefer jj commands over git for all local operations.
+
+- **`/using-jj`** — Primary jj workflow reference. Trigger on any jj/jujutsu operation: commits, rebasing, bookmarks, revsets, absorb, oplog recovery. Contains critical AI-specific rules (always use `-m` flag to avoid blocking on an editor).
+- **`/onevcat-jj`** — jj for agent workflows. Covers colocated git+jj setup, the change model, bookmarks, parallel workspaces, and common agent patterns.
+- **`/jj-hunk`** — Programmatic hunk selection for jj. Use when splitting commits or making partial commits without interactive mode.
 
 ## Key Patterns
 

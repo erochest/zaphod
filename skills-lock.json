@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "skills": {
+    "jj-hunk": {
+      "source": "laulauland/jj-hunk",
+      "sourceType": "github",
+      "computedHash": "e075ee23ae3805ed83adf4c3c3f2db07194c75694b502767b7c41299c578c13d"
+    },
+    "onevcat-jj": {
+      "source": "onevcat/skills",
+      "sourceType": "github",
+      "computedHash": "c3321acb37a5a1d6faa257f5d155a238d5ed478d2c93841a4918004763ba0719"
+    },
+    "tdd": {
+      "source": "mattpocock/skills",
+      "sourceType": "github",
+      "computedHash": "ad055544599481182d0079c4198e85da26677cb408a677be2da04915375f0427"
+    },
+    "using-jj": {
+      "source": "trevors/dot-claude",
+      "sourceType": "github",
+      "computedHash": "df6673aaf571701962fbe7fb24399da25ceb6d4e4dffa2890c3d58f2d834c930"
+    }
+  }
+}
